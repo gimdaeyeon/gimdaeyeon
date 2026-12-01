@@ -8,5 +8,4 @@
 <br>
 <br>
 
-[Portfolio ↗](https://daeyeon-dev.vercel.app/) &nbsp;·&nbsp; [rlaeodus1306@naver.com](mailto:rlaeodus1306@naver.com)
-[]()
+[<kbd>&nbsp;Portfolio&nbsp;↗&nbsp;</kbd>](https://daeyeon-dev.vercel.app/) &nbsp;[<kbd>&nbsp;rlaeodus1306@naver.com&nbsp;</kbd>](mailto:rlaeodus1306@naver.com)
